@@ -1,0 +1,6 @@
+{
+  "name": "Fitness Tracker",
+  "description": "A complete, modern, and highly personalized fitness, workout, nutrition, hydration, and sleep tracking companion with AI coaching advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
